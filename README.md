@@ -1,4 +1,4 @@
-# DMPPred: Identification of Antigenic Regions for Type 1 Diabetes
+# DMPPred: a tool for identification of antigenic regions responsible for inducing type 1 diabetes mellitus
 
 **DMPPred** is a specialized computational tool developed to identify, design, and scan for antigenic regions or epitopes responsible for inducing an autoimmune response in **Type 1 Diabetes Mellitus (T1DM)**. 
 This resource is the first of its kind to provide a high-precision method for predicting T1DM-associated peptides, which is crucial for the development of antigen-specific immunotherapies.
