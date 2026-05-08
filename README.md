@@ -11,8 +11,9 @@ This resource is the first of its kind to provide a high-precision method for pr
 Kumar, N., Patiyal, S., Choudhury, S., Tomer, R., Dhall, A., & Raghava, G. P. S. (2023).
 **DMPPred: a tool for identification of antigenic regions responsible for inducing type 1 diabetes mellitus.** *Briefings in Bioinformatics*, 24(1), 1-9.
 
-
 [https://doi.org/10.1093/bib/bbac525](https://doi.org/10.1093/bib/bbac525) 
+
+This tool and dataset is also available on Zenodo at https://doi.org/10.5281/zenodo.20083963
 
 
 ## About the Research
